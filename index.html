@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090e11">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>LAST STOP · Renderstatus</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23152025'/%3E%3Cpath d='M8 6h5v15h11v5H8z' fill='%23ffbd67'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e9eeeb;background:#090e11;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;--amber:#ffc074;--muted:#a2b3b8;--line:#283338;--mint:#81d9c2;--red:#ff9d87}main{max-width:1152px;margin:auto;padding:0 32px 32px}header,.spread,.brand,.badge,.line,.status,footer{display:flex;align-items:center}header,.spread,footer{justify-content:space-between;gap:12px}header{min-height:84px;flex-wrap:wrap;padding:16px 0}.brand{gap:16px}.logo{font-size:23px;font-weight:950;letter-spacing:-.7px;line-height:1;white-space:nowrap;transform:scaleX(.88);transform-origin:left center;margin-right:-11px}.logo i{color:var(--amber);font-style:normal}.brand h1{font-size:14px;font-weight:500;color:var(--muted);padding-left:16px;border-left:1px solid #49585b;margin:0}small,.eyebrow,.badge,.tag,th,footer,.stamp{font:500 11px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}.stamp{letter-spacing:.1px;text-transform:none;font-size:12px}.status{gap:15px;flex-wrap:wrap}.badge{gap:8px;letter-spacing:1px;color:var(--mint)}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor;flex:none}.warn{color:var(--red)!important}.hero{position:relative;overflow:hidden;border:1px solid #34464b;border-radius:14px;background:#101b20;isolation:isolate;min-height:255px}.art{position:absolute;inset:0 0 0 auto;height:100%;width:73%;z-index:-2}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101b20 26%,#101b20de 38%,transparent 73%),linear-gradient(0deg,#0c161b 0%,transparent 40%);z-index:-1}.lead{padding:27px 30px 24px}.eyebrow{letter-spacing:2px;color:#c5d5d9}.big{font-size:clamp(54px,7vw,80px);font-weight:690;letter-spacing:-.055em;line-height:1.12;margin:7px 0}.big span{font-size:.54em;letter-spacing:-.04em;color:var(--amber)}.count{font-size:15px;color:#c2d0d2}.count strong{color:white}.track{overflow:hidden;background:#29353a;border-radius:3px;height:6px;min-width:60px}.fill{background:var(--amber);height:100%;width:0;transition:width .6s}.hero .track{height:10px;margin:26px 0 12px;position:relative;background:#35444a}.hero .track:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(5% - 2px),#101a1f99 calc(5% - 2px) 5%)}.line{gap:9px;flex-wrap:wrap;font-size:13px}.line .dot{color:var(--amber)}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0 20px;gap:12px}.stat,.panel{background:#10171b;border-radius:12px;border:1px solid var(--line)}.stat{padding:18px 20px}.stat strong{font-size:clamp(20px,2.1vw,27px);display:block;letter-spacing:-.7px;margin:6px 0 3px}.stat span,.hint,.issue,footer{font-size:13px;color:var(--muted)}.panels{display:grid;grid-template-columns:2.1fr 1fr;gap:16px;align-items:start}.panel{padding:20px 22px;min-width:0}h2{font-size:18px;margin:0;font-weight:630;letter-spacing:-.4px}.scene{padding:13px 0;border-bottom:1px solid #223035;display:grid;grid-template-columns:110px 1fr 56px 66px 68px;gap:12px;align-items:center;font-size:14px}.scene:last-child{border:0}.scene>span{text-align:right}.scene b{font-weight:550;display:block}.tag{font-size:10px;display:block;letter-spacing:.5px;color:var(--muted)}.listHead{padding:15px 0 8px;letter-spacing:.3px;font-size:10px}.listHead span:first-child{text-align:left}.done .fill{background:var(--mint)}.done .tag{color:var(--mint)}.active .tag,.active b,.active .pct{color:var(--amber)}.failed .tag{color:var(--red)}.failed .fill{background:var(--red)}.pct{font-weight:560;font-size:13px}.side{display:grid;gap:16px}.process{border-bottom:1px solid var(--line);padding:15px 0;flex-wrap:wrap;font-size:14px}.process:last-child{border:0;padding-bottom:0}.process b{font-size:13px;font-weight:500;display:flex;gap:8px;align-items:center}.positive{color:var(--mint)}.issue{border-left:2px solid var(--red);background:#281d1b;margin-top:14px;padding:12px 14px;color:#e1c4bc;line-height:1.6}.issue b{color:var(--red);display:block;margin-bottom:4px}.note{font-size:13px;line-height:1.55;color:var(--muted);margin:12px 0 0}.hint{line-height:1.6}.stale{padding:14px 18px;border:1px solid #ae6553;background:#341e1c;border-radius:10px;color:#ffc4b3;margin-bottom:16px;font-weight:600}.old .hero,.old .stats{filter:saturate(.38)}footer{margin-top:22px;border-top:1px solid var(--line);padding:15px 0;letter-spacing:0;font-size:11px;text-transform:none;flex-wrap:wrap}a{color:var(--amber)}[hidden]{display:none!important}
+@media(max-width:960px){.panels{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:25px}main{padding:0 22px 24px}.art{width:85%}.hero:after{background:linear-gradient(90deg,#101b20 15%,#101b20bf 42%,transparent 78%),linear-gradient(0deg,#0c161b 0%,transparent 45%)}}
+@media(max-width:680px){main{padding:0 14px 15px}header{gap:13px;padding:21px 2px 17px}.brand,.status{width:100%;justify-content:space-between}.brand h1{border:none}.lead{padding:21px 17px}.hero{min-height:0}.hero .track{margin-top:20px}.art{width:100%;height:160px;right:-12%;top:5px}.hero:after{background:linear-gradient(90deg,#101b20 0%,#101b20ab 39%,transparent 70%),linear-gradient(0deg,#101b20 25%,transparent 59%)}.big{font-size:54px;margin:10px 0 17px}.count,.line,.hint{font-size:12px}.line{gap:7px}.stats,.side,.panels{gap:10px}.stats{margin:10px 0}.side{grid-template-columns:1fr}.stat{padding:13px 12px;min-width:0}.stat strong{font-size:clamp(17px,5vw,23px);letter-spacing:-.4px}.stat span,.stamp{font-size:11px}.panel{padding:16px}.scene{grid-template-columns:1fr 46px 50px 52px;font-size:13px;gap:8px}.scene .track{grid-row:2;grid-column:1/-1;height:5px}.listHead span:nth-child(2){display:none}.scene .tag{font-size:9px;letter-spacing:0}.listHead{font-size:9px}.pct{font-size:12px}.eyebrow,small,.badge{font-size:10px;letter-spacing:.65px}.spread{gap:6px;flex-wrap:wrap}.status{gap:5px}.stale{font-size:13px}h2{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style></head>
+<body><main>
+<header><div class="brand"><div class="logo">LAST <i>STOP</i></div><h1>Renderstatus</h1></div><div class="status"><span class="badge" id="badge"><i class="dot"></i><span id="fresh">Abruf</span></span><time class="stamp" id="stamp"></time></div></header>
+<div id="notice" class="stale" role="alert" hidden></div>
+<noscript>Für die Statusanzeige ist JavaScript erforderlich.</noscript>
+<section class="hero">
+<svg class="art" viewBox="0 0 780 280" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<defs>
+<radialGradient id="fog" cx=".62" cy=".55" r=".55"><stop stop-color="#759193"/><stop offset=".48" stop-color="#36535c"/><stop offset="1" stop-color="#101b20"/></radialGradient>
+<radialGradient id="lamp"><stop stop-color="#ffd791" stop-opacity=".85"/><stop offset="1" stop-color="#f8a148" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x2="0" y2="1"><stop stop-color="#263d44"/><stop offset="1" stop-color="#0b1318"/></linearGradient>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#774f31"/><stop offset=".36" stop-color="#382f25"/><stop offset=".4" stop-color="#17272c"/><stop offset="1" stop-color="#0d181b"/></linearGradient>
+<pattern id="rain" width="57" height="41" patternUnits="userSpaceOnUse"><path d="M8 0l-4 16M38 10l-2 8M23 27l-3 13M56 19l-1 5" stroke="#a4bdc6" stroke-width=".6" opacity=".14"/></pattern>
+<pattern id="windows" width="24" height="23" patternUnits="userSpaceOnUse"><path d="M2 3h7v10H2zM13 3h7v10h-7z" fill="#68818a" opacity=".15"/></pattern>
+<g id="post"><path d="M0 0v-152q0-12-10-12h-35" stroke="#0a171c" stroke-width="4" fill="none"/><path d="M-50-162h26" stroke="#ffd99b" stroke-width="3"/><ellipse cx="-37" cy="-161" rx="60" ry="51" fill="url(#lamp)" opacity=".42"/></g>
+<filter id="blur"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<path fill="url(#fog)" d="M0 0h780v280H0z"/>
+<path fill="#233a42" opacity=".7" d="M0 185V38h206v31h63V44h58v43h25v-7h53v48h44v8h30v50M780 186V15h-55v35h-54v17h-38v42h-46v34h-57v43"/>
+<path fill="#12242b" d="M0 186V62h245v24h64v15h40v17h31v17h39v28h37v23M780 187V53h-63v26h-33v27h-43v33h-36v12h-24v34"/>
+<path fill="url(#windows)" d="M175 178V88h131v28h42v62M784 165V60h-65v40h-28v65"/>
+<path d="M727 81h10v12h-10zM753 128h8v9h-8zM310 128h7v10h-7zM263 103h8v10h-8z" fill="#e1aa6c" opacity=".55"/>
+<path fill="url(#road)" d="M0 181H780V280H0z"/><path d="M0 242L433 181H300L0 197M780 216L558 181h88l134 9" fill="#0c171c"/>
+<g opacity=".66"><use href="#post" transform="translate(386 185) scale(-.52 .52)"/><use href="#post" transform="translate(429 183) scale(-.28 .28)"/><use href="#post" transform="translate(602 184) scale(.38)"/></g>
+<use href="#post" transform="translate(731 194) scale(1.05)"/><use href="#post" transform="translate(302 197) scale(-.93 .93)"/>
+<path d="M185 280l272-96M699 280L528 184" stroke="#a7baba" opacity=".28" stroke-width="2"/><path d="M410 280l90-96" stroke="#dbdad0" opacity=".48" stroke-dasharray="27 16 15 10 5 7" stroke-width="3"/>
+<g filter="url(#blur)" opacity=".55"><path d="M515 192l-46 88h28l25-88M621 192l19 88h31l-42-88" fill="#e74527"/><path d="M686 189l26 91h20l-43-91M341 189l-77 91h26l56-91" fill="#ddb377" opacity=".5"/></g>
+<g transform="translate(461 70)">
+<path d="M0 48L42 9Q47 5 57 5H166Q178 5 178 17V123H47L0 109Z" fill="#0a1012" stroke="#658285" stroke-width="1.3"/>
+<path d="M10 44L43 14V108L10 100Z" fill="#142129"/><path d="M12 46L40 19V73L12 78Z" fill="url(#glass)"/>
+<path d="M20 36V104M30 24V106" stroke="#0b1518" stroke-width="3"/>
+<path d="M49 10h117q7 0 7 8v94H49Z" fill="#1e3036"/><path d="M54 17h114v64H54z" fill="#050c10"/><path d="M58 31h106v45H58z" fill="url(#glass)"/>
+<path d="M61 35h95M65 38h74" stroke="#efbc7c" opacity=".5"/><path d="M110 32v44M72 65h12v10m36 0v-9h19v9" stroke="#081215" stroke-width="4"/>
+<rect x="95" y="20" width="32" height="8" fill="#dd9b50" opacity=".8"/><path d="M99 20v8m5-8v8m5-8v8m5-8v8m5-8v8m5-8v8" stroke="#523820" stroke-width="1"/>
+<path d="M55 92h111v15H55z" fill="#142126"/><path d="M80 91h62m-62 4h62m-62 4h62m-62 4h62" stroke="#070f11" stroke-width="2"/>
+<path d="M46 109H178V122H46Z" fill="#111a1d"/><path d="M57 121v9h16v-9M149 121v9h16v-9" fill="#061013"/>
+<g fill="#fb4425"><rect x="54" y="88" width="8" height="18" rx="2"/><rect x="160" y="88" width="8" height="18" rx="2"/><circle cx="56" cy="14" r="2"/><circle cx="167" cy="14" r="2"/></g>
+<g fill="#f5310c" filter="url(#blur)" opacity=".75"><circle cx="58" cy="97" r="9"/><circle cx="164" cy="97" r="9"/></g><path d="M55 92h6m100 0h6M55 99h6m100 0h6" stroke="#ffb394" stroke-width="2"/>
+</g><path fill="url(#rain)" d="M0 0h780v280H0z"/></svg>
+<div class="lead"><div class="eyebrow">Gesamtfortschritt</div><div class="big" id="percent">—</div>
+<div class="count" id="count">Renderdaten werden geladen …</div>
+<div class="track" role="progressbar" aria-label="Gesamtfortschritt" id="bar"><div class="fill"></div></div>
+<div class="spread"><div class="line"><i class="dot"></i><strong id="active">—</strong><span class="muted" id="speed"></span></div><span class="hint" id="left"></span></div></div></section>
+<div class="stats">
+<div class="stat"><small>Ø pro Frame</small><strong id="avg">—</strong><span>Alle gerenderten Bilder</span></div>
+<div class="stat"><small>Restdauer</small><strong id="eta">—</strong><span>Reine Renderzeit</span></div>
+<div class="stat"><small>Voraussichtliches Ende</small><strong id="end">—</strong><span id="endHint">Ortszeit Berlin</span></div>
+<div class="stat"><small>Speicher frei</small><strong id="disk">—</strong><span>Renderlaufwerk</span></div></div>
+<div class="panels"><section class="panel"><div class="spread"><h2>Cutscenes</h2><span class="hint" id="finished"></span></div>
+<div class="scene listHead tag"><span>Szene</span><span></span><span>Anteil</span><span>Fertig</span><span>Fehlen</span></div><div id="rows"></div>
+<p class="note" id="edits"></p></section>
+<div class="side"><section class="panel"><h2>Prozesse</h2><div id="process"></div></section>
+<section class="panel"><div class="spread"><h2>Fehler &amp; Hinweise</h2><span class="hint" id="errors"></span></div><div id="issues"></div><p id="method" class="note"></p></section></div></div>
+<footer><span>Messung alle 10 Min. · Abruf alle 30 Sek.</span><span>Alle Uhrzeiten in Berlin · Veraltet ab 20 Min.</span></footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const set=(id,v)=>$(id).textContent=v;
+const fmt=n=>n.toLocaleString('de-DE');
+const dec=n=>n.toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1});
+const pad=n=>String(n).padStart(2,'0');
+const date=(s,full=false)=>new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',day:'2-digit',month:'2-digit',year:full?'numeric':undefined,hour:'2-digit',minute:'2-digit'}).format(new Date(s*1000));
+const percentage=(n,d)=>n===d?100:Math.min(99.9,100*n/d);
+const states={done:'Fertig',render:'Rendert',waiting:'Wartet',check:'Prüfung',setup:'Aufbau',retry:'Neuversuch',export:'Export',delayed:'Verzögert',interrupted:'Unterbrochen',exportError:'Exportfehler',renderError:'Renderfehler',sourceError:'Szenenfehler',editError:'Schnittfehler',disk:'Speicher',incomplete:'Unvollständig',unknown:'Unbekannt'};
+const problems={exportError:'Export oder Prüfung fehlgeschlagen. Die Szene muss erneut verarbeitet werden.',renderError:'Der Renderauftrag ist fehlgeschlagen.',sourceError:'Die Szene konnte nicht vorbereitet werden.',editError:'Der Schnitt konnte nicht erstellt werden.',disk:'Zu wenig freier Speicher. Die Warteschlange pausiert.',incomplete:'Für diese Szene fehlen bestätigte Bilder.',delayed:'Seit längerer Zeit wurde kein neuer Frame bestätigt.',interrupted:'Der laufende Auftrag wird nicht mehr erkannt.',unknown:'Der Status ist nicht eindeutig.'};
+const roles={worker:'Blender',queue:'Warteschlange',finalizer:'Abschlussprüfung'};
+const processStates={render:'Rendert',export:'Exportiert',setup:'Szenenaufbau',check:'Prüft',waiting:'Wartet',active:'Aktiv',off:'Inaktiv',stopped:'Angehalten',unknown:'Unbekannt'};
+let last=null,failed=false,busy=false;
+function freshness(){
+ const age=last?Math.floor(Date.now()/1000)-last.at:0;
+ const old=age>=1200 || age< -120;
+ const warning=failed||old;
+ document.body.classList.toggle('old',warning);
+ $('badge').classList.toggle('warn',warning);
+ set('fresh',old?'Veraltet':failed?'Abruffehler':'Aktuell');
+ $('notice').hidden=!warning;
+ set('notice',age>=1200?'Veraltete Daten · Seit '+Math.floor(age/60)+' Minuten liegt keine neue Messung vor. Alle Angaben zeigen den letzten bekannten Stand.':old?'Zeitstempel unplausibel. Bitte die Gerätezeit prüfen.':failed?'Keine Verbindung zu den Statusdaten. Neuer Versuch in 30 Sekunden.':'');
+ if(warning){set('end','—');set('endHint','Prognose ausgesetzt');set('eta','—')}
+ else if(last){
+   const t=last.remaining, m=Math.round(t/60);
+   set('eta',t==null?'—':t===0?'Fertig':Math.floor(m/60)+' h '+pad(m%60)+' min');
+   set('end',t?date(last.at+t):'—');
+   set('endHint',t?'Hochrechnung · Berlin':t===0?'Alle Bilder fertig':'Keine aktuelle Prognose');
+ }
+}
+function render(d){
+ const scenes=d.scenes;
+ const unique=scenes.filter(s=>!s.edit);
+ const sum=(arr,key)=>arr.reduce((v,s)=>v+s[key],0);
+ const total=sum(unique,'total'),done=sum(unique,'done'),pct=percentage(done,total);
+ const active=scenes.find(s=>s.id===d.current);
+ const errors=scenes.filter(s=>problems[s.state]);
+ const complete=scenes.filter(s=>s.state==='done').length;
+ set('stamp','Stand '+date(d.at,true));$('stamp').dateTime=new Date(1000*d.at).toISOString();
+ $('percent').innerHTML=dec(pct)+'<span> %</span>';
+ $('bar').setAttribute('aria-valuenow',pct.toFixed(1));$('bar').firstElementChild.style.width=pct+'%';
+ $('count').innerHTML='<strong>'+fmt(done)+'</strong> von '+fmt(total)+' Renderframes';
+ set('left',fmt(total-done)+' Frames offen');
+ set('active',active?'Szene '+pad(active.id)+' · '+states[active.state]:complete===scenes.length?'Alle Szenen fertig':'Keine aktive Szene gemeldet');
+ set('speed',active&&d.recent&&active.state==='render'?'Ø '+dec(d.recent)+' s · letzte 30 Frames':'');
+ set('avg',d.average?dec(d.average)+' s':'—');set('disk',dec(d.freeGiB)+' GiB');
+ set('finished',complete+' von '+scenes.length+' fertig');
+ $('rows').innerHTML=scenes.map(s=>{
+   const percent=percentage(s.done,s.total);
+   const style=problems[s.state]?'failed':s===active?'active':s.state==='done'?'done':'';
+   return '<div class="scene '+style+'"><div><b>Szene '+pad(s.id)+'</b><span class="tag">'+states[s.state]+(s.edit?' · Schnitt':'')+'</span></div><div class="track" role="progressbar" aria-label="Szene '+s.id+'" aria-valuenow="'+percent.toFixed(1)+'"><div class="fill" style="width:'+percent+'%"></div></div><span class="pct">'+dec(percent)+' %</span><span>'+fmt(s.done)+'</span><span class="muted">'+fmt(s.total-s.done)+'</span></div>';
+ }).join('');
+ set('edits','Mit Schnitten sind '+fmt(sum(scenes,'done'))+' von '+fmt(sum(scenes,'total'))+' Bildpositionen fertig. Schnitte verwenden vorhandene Bilder und zählen beim Renderfortschritt nur einmal.');
+ $('process').innerHTML=Object.entries(roles).map(([k,label])=>{
+    const v=d.process[k], c=['stopped','unknown'].includes(v)?'warn':v==='off'||v==='waiting'?'muted':'positive';
+    return '<div class="process spread">'+label+'<b class="'+c+'"><i class="dot"></i>'+processStates[v]+'</b></div>';
+ }).join('');
+ set('errors',errors.length?String(errors.length)+' offen':'Keine Fehler');
+ $('issues').innerHTML=errors.map(s=>'<div class="issue"><b>Szene '+pad(s.id)+' · '+states[s.state]+'</b>'+problems[s.state]+'</div>').join('');
+ set('method',(errors.some(s=>s.done<s.total&&!s.edit)?'Die Prognose setzt voraus, dass offene Szenen nachgeholt werden. ':'')+'Für die aktuelle Szene zählt das Tempo der letzten 30 Frames, für weitere Szenen der Mittelwert vergleichbarer Bilder. Pausen, Fehlerbehebung und Export kommen hinzu.');
+}
+function valid(d){
+ const has=(map,k)=>typeof k==='string'&&Object.prototype.hasOwnProperty.call(map,k);
+ return d.schema===1&&Number.isSafeInteger(d.at)&&Array.isArray(d.scenes)&&d.scenes.length===9&&d.scenes.every((s,i)=>s.id===i+1&&Number.isSafeInteger(s.total)&&s.total>0&&Number.isSafeInteger(s.done)&&s.done>=0&&s.done<=s.total&&has(states,s.state))&&Object.keys(roles).every(k=>has(processStates,d.process[k]))&&Number.isFinite(d.freeGiB)&&[d.recent,d.average,d.remaining].every(v=>v==null||Number.isFinite(v));
+}
+async function refresh(){
+ if(busy)return;
+ busy=true;
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ try{
+  const res=await fetch('./status.json?t='+Math.floor(Date.now()/30000),{cache:'no-store',signal:controller.signal});
+  if(!res.ok)throw Error();
+  const data=await res.json();
+  if(!valid(data))throw Error();
+  if(!last||data.at>last.at){render(data);last=data}
+  failed=false;
+ }catch(e){failed=true}
+ finally{clearTimeout(timer);busy=false;freshness()}
+}
+refresh();setInterval(refresh,30000);setInterval(()=>{if(last)freshness()},5000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+</script></body></html>
